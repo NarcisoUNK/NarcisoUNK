@@ -31,5 +31,5 @@
 * **[Vulnerability Research & CTFs](Link-to-your-repo):** Documented step-by-step methodologies for exploiting web vulnerabilities (SQLi, LFI, RCE) focusing on root-cause analysis and remediation.
 
 ## 📫 Communications & OPSEC
-- **LinkedIn:** [linkedin.com/in/YourProfile](https://linkedin.com/in/YourProfile)
+- **LinkedIn:** https://www.linkedin.com/in/rafaelnarciso/
 - **Email:** rafaelnarciso36@gmail.com
